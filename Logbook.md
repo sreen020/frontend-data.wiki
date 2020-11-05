@@ -79,4 +79,20 @@ https://github.com/sreen020/functional-programming/issues
 ***
 
 
-## 30-10-2020
+## 2-11-2020
+
+Hi guys, Curre… Sjoerd here,
+Hier is de dag dan, de dag dat ik met D3 aan de slag ben gegaan. Allereerst heb ik de tutorials van Curren gekeken waarin hij uitlegt over VizHub en D3. Hierna ben ik maar begonnen met de eerste opdracht, namelijk een smiley maken in D3. Het is misschien een “simpele” begin opdracht maar ik heb heel veel geleerd van dit. Ik heb meerdere mensen horen zeggen dat ze deze zogenaamde onzin opdracht over willen slaan maar ik adviseer iedereen om deze 45 minuten course te kijken!
+
+Na het maken van deze fantastische smiley ben ik begonnen aan het echte werk. Uiteindelijk wil ik een kaart gaan maken dus heb ik de Curren course gedaan: “Let's make a map with D3.js!” Dit ging verbazingwekkend goed. Ik snapte het en kreeg al snel het idee dat ik dit goed zou kunnen implementeren in mijn eigen project. 
+
+D3 leek opeens niet meer zo eng.
+
+Smiley: https://vizhub.com/sreen020/2d48446d79d540a2a999965c3947655f
+World map: https://vizhub.com/sreen020/24378349a4fa4fbdbeaf9ba60e7ac3b6
+
+
+***
+
+
+## 3-11-2020
