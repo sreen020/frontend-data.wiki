@@ -96,3 +96,44 @@ World map: https://vizhub.com/sreen020/24378349a4fa4fbdbeaf9ba60e7ac3b6
 
 
 ## 3-11-2020
+
+Gisteren heeft mij erg geholpen met mijn symposter syndrome. Ik had (eigenlijk voor het eerst dit blok) het idee dat alles helemaal goed ging komen. Met deze instelling ben ik vandaag opgestaan. Na het maken van een wereldkaart ben ik benieuwd geworden hoe dit zit met mijn uiteindelijke doel, de kaart van Nederland.
+
+Ik ben verder gaan werken in vizhub en ben verder gaan bouwen op de wereldkaart van gister. Allereerst liep ik tegen iets aan, de data. Ik kon wel de optrek en de provincies van Nederland vinden maar de steden of gemeentes niet. Uiteindelijk kwam ik op een website die je data geeft van alle gemeentes in heel Nederland. 
+
+Na een paar tegenslagen kwam er uiteindelijk een mooie kaart van Nederland uit die gesplitst is in gemeentes. Dit geeft me een goed gevoel! Danny stuurde mij een link om te scalen naar de bounding box van je SVG. Hier heb ik het laatste uur naar gekeken maar moet ik nog aan beginnen.
+
+
+***
+
+
+## 4-11-2020
+Vandaag heb ik niet al te veel kunnen werken aan mijn code, we hadden vandaag veel college’s en meetings. Wel heb ik een beginnetje gemaakt aan de bounding scale functie.
+
+
+***
+
+
+## 5-11-2020
+De bounding scale functie is lastiger dan gedacht. Ik krijg veel errors waar weinig over te vinden is op google. Ook liep ik in het begin tegen errors aan die uit de D3 bestanden kwamen. Al snel kwam ik er achter dat het dan alsnog aan mijn eigen bestanden lag. 
+
+Aan het eind van de dag heb ik het nog steeds niet voor elkaar om in te zoomen. Wel ben ik een stuk verder gekomen. 
+
+
+***
+
+
+## 6-11-2020
+Vandaag heb ik veel lopen schelden tegen mijn laptop… Alles ging mis en ik heb eigenlijk de hele dag besteed aan errors. Helaas moet ik de dag nu afsluiten met een nog steeds niet werkende zoom functie. Ik heb er over nagedacht om dit te skippen en pas op het eind te implementeren maar dat ga ik toch maar niet doen. Ik heb Gijs een bericht gestuurd en hij gaat Maandag even met me kijken waar de errors vandaan komen.
+
+
+***
+
+
+## 7-11-2020
+Gijs to the rescue!<br>
+Rowin (zelfde probleem), Gijs en ik hebben bijna 2 uur met elkaar in een call gezeten om de problemen op te lossen. Uiteindelijk zijn we er uitgekomen. Ik ben erg blij dat het opgelost is maar teleurgesteld in de oorzaak van het probleem. Na heel veel verschillende dingen proberen zijn we maar gaan kijken naar de versies van D3 en de andere packages en ja hoor. De topojson package was een andere update dat de D3 zelf… met een simpele link was het allemaal opgelost. Na al het “kloten” op het probleem te vinden moest de code nog wel een beetje herschreven worden maar dit was zo gedaan.
+
+
+TopoJson: https://cartomap.github.io/nl/
+https://vizhub.com/sreen020/f29bf760c4ef40efaa0343794f63e1d0
