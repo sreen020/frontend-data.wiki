@@ -1,7 +1,5 @@
 <p><strong><i><a href='https://github.com/sreen020/frontend-data/wiki/Concept'>Concept</a></i></strong></p>
 
-<p><strong><i><a href='https://github.com/sreen020/frontend-data/wiki/Workflow'>Workflow</a></i></strong></p>
-
 <p><strong><i><a href='https://github.com/sreen020/frontend-data/wiki/Datacleaning'>Cleaning data</a></i></strong></p>
 
 <p><strong><i><a href='https://github.com/sreen020/frontend-data/wiki/Functional-Programming'>Functional programming</a></i></strong></p>
