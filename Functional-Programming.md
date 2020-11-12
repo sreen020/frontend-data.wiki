@@ -65,9 +65,30 @@ In de parameter van een .filter kan een andere functie als callback meegegeven w
 ***Async Await***
 Hier haal ik de data op met gebruik van een async functie. Hierdoor haalt hij eerst de data binnen en daarna zet hij deze data om naar Json en pas daarna wordt de data mee gestuurd met een functie.
 
+```js
 async function getData(url) {
   const res = await fetch(url);
   const data = await res.json();
   
   showSellingpoint(data);
 }
+```
+
+***Promises***
+je kan de data ook fetchen dmv een promise. Hier gebeurt precies hetzelfde alleen in plaats van wachten op de op de await, belooft (promise) hij dat er na de response iets anders gebeurt (.then). 
+
+```js
+export default function () {
+  return fetch("https://cartomap.github.io/nl/wgs84/gemeente_2020.topojson")
+    .then((res) => res.json())
+    .then((data) => {
+      return data;
+    });
+}
+```
+
+Ook dit kan je in een variable meegeven:
+Deze functie wordt pas uitgevoerd als de data binnengehaald is.
+```js
+export const zoomFunction = nlData().then((data) => {
+```
