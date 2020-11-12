@@ -1,1 +1,60 @@
-a
+## FRONT-END Functional programming
+
+***Waarom is functional programming handig?***<br>
+Met gebruik van functional programming zorg je ervoor dat het duidelijk is wat er gebeurt en wat er aangeroepen wordt. Dit betekend vooral dat je minder bugs krijgt en vooral sneller bugs kan fixen. Omdat je functies meerdere keren gebruikt hoef je ook minder code te schrijven. Hierdoor wordt je code leesbaarder en overzichtelijker (niet iedereen is het hier mee eens).
+
+***Wat is functional programming?***<br>
+Het doel van functional programming is dat je jouw code zo schrijft dat de functies meerdere keren gebruikt kunnen worden. 
+
+```js
+Let amount = 10;
+
+function addAmount() {
+   amount = amount + 2;
+   return amount;  
+}
+// result == 12
+```
+
+Het voorbeeld hierboven werkt, alleen we maken hier geen gebruik van functioneel programmeren… Deze functie werkt alleen voor de variable “amount”, stel dat er straks een nieuwe variable bijkomt waar ook 2 aan toegevoegd moet worden… dan zouden we deze functie 2 keer moeten schrijven? Of toch niet? <br>
+In dit voorbeeld wordt er gebruik gemaakt van een parameter. Dit zorgt ervoor dat de dezelfde functie meerdere keren kan aanroepen met verschillende values. 
+
+```js
+
+function addAmount(amount) {
+  return amount +  2;
+}
+
+addAmount(10);
+addAmount(50);
+// result == 12
+// result == 52
+
+```
+
+
+Wat je ook veel gebruikt met functional programming is het voorbeeld hieronder: Deze functie wordt aangemaakt als een anonieme functie en wordt geassigned aan de variable “addAmount”, 
+
+```js
+
+var addAmount = function() {…}
+
+```
+
+***High-order functions***<br>
+Hierboven zien we dat je een functie kan meegeven aan een variable, je kan hierdoor ook een functie meegeven aan een andere functie. Dit is een high-order function.
+Een voorbeeld van een high-order function is een .filter. Hieronder zie je een voorbeeld hoe ik filter heb gebruikt in mijn project.
+
+In de parameter van een .filter kan een andere functie als callback meegegeven worden. Hij verwacht een true of een false terug te krijgen. Aan de hand van deze true of false zet hij de value/object in de array.
+
+```js
+
+    const makeArrUnique = (value, index, self) => {
+      if (value != null) {
+        return self.indexOf(value) === index
+      }
+    }
+
+    const filteredUniqueValues = arrayWithAllYears.filter(makeArrUnique)
+
+```
