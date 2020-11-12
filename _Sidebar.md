@@ -11,4 +11,4 @@
 <p><strong>Overall</strong></p>
 
 <p><small><i><a href='https://github.com/sreen020/frontend-data/wiki/Logbook'>Logbook</a></i></small></p>
-<p><small><i><a href='https://github.com/sreen020/frontend-data/wiki/Resourses'>Logbook</a></i></small></p>
+<p><small><i><a href='https://github.com/sreen020/frontend-data/wiki/Resourses'>Resourses</a></i></small></p>
