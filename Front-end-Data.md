@@ -18,12 +18,14 @@ async function getData(url) {
 ***
 
 ***Toon circles op de map***<br>
-Met de onderstaande code wordt er voor elk object uit de data een circle gemaakt en dmv longitude en latitude op de juiste plek gezet.
+Met de onderstaande code wordt er voor elk object uit de data een circle gemaakt en dmv longitude en latitude op de juiste plek gezet. <br>
 Ook zie je dat er onderaan drie verschillende functies worden aangeroepen aan de hand van een event. Dit zorgt ervoor dat de tooltip zichtbaar wordt met de juiste data
 
 ```js
 
-    points.enter()
+      const points = g.selectAll('circle')
+        .data(data)
+        .enter()
         .append('circle')
         .attr("r", 3)
         .attr("cx", function(d) { return projection([d.location.longitude, d.location.latitude])[0] })
@@ -32,6 +34,19 @@ Ook zie je dat er onderaan drie verschillende functies worden aangeroepen aan de
         .on("mousemove", mouseMove)
         .on("mouseout", mouseOut)
 
+```
+
+D3 werkt op een aparte manier, je moet namelijk een DOM element selecteren dat nog niet bestaat, in dit geval circle. Door het gebruik van **.enter** identificeert hij zich als het DOM element die toegevoegd moet worden als de array langer is dan het aantal elementen dat er staan. Als er nog geen van deze elementen staan voegt hij er evenveel toe als het aantal objecten in .data. Door hierna .append('circle') te doen weet hij welk element hij moet toevoegen en hier kan je dmv .attr ook attributen aan meegeven.<br>
+Dit zelfde kan je doen met **.exit()** en **.remove**. Wanneer het aantal values uit jouw array minder is dan het aantal DOM elementen kan je die weghalen door het volgende te doen:
+
+Stel je voor dat in deze div 10 P elementen staan. Je past de data aan waardoor je nog maar 3 objecten in de .data hebt staan. Door de onderstaande code haalt hij de overige/onnodige elementen weg.
+
+```js
+d3.select("div")
+  .selectAll("p")
+  .data(data)
+  .exit()
+  .remove();
 ```
 
 ***
