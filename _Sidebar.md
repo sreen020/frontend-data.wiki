@@ -6,6 +6,8 @@
 
 <p><strong><i><a href='https://github.com/sreen020/frontend-data/wiki/Functional-Programming'>Functional programming</a></i></strong></p>
 
+<p><strong><i><a href='https://github.com/sreen020/frontend-data/wiki/Front-end-Data'>Front-end Data</a></i></strong></p>
+
 <p><strong><i><a href='https://github.com/sreen020/frontend-data/wiki/Vizhub-oefeningen'>Vizhub oefeningen</a></i></strong></p>
 
 <p><strong><i><a href='https://github.com/sreen020/frontend-data/wiki/Evaluatie'>Evaluatie</a></i></strong></p>
