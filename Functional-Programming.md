@@ -62,7 +62,7 @@ In de parameter van een .filter kan een andere functie als callback meegegeven w
 
 ***
 
-***Async Await***
+***Async Await***<br>
 Hier haal ik de data op met gebruik van een async functie. Hierdoor haalt hij eerst de data binnen en daarna zet hij deze data om naar Json en pas daarna wordt de data mee gestuurd met een functie.
 
 ```js
@@ -74,7 +74,7 @@ async function getData(url) {
 }
 ```
 
-***Promises***
+***Promises***<br>
 je kan de data ook fetchen dmv een promise. Hier gebeurt precies hetzelfde alleen in plaats van wachten op de op de await, belooft (promise) hij dat er na de response iets anders gebeurt (.then). 
 
 ```js
