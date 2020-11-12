@@ -17,9 +17,11 @@ De filmpjes van Curren hebben mij een goede basis gegeven. Hierna heb ik veel ge
 - Map, filter
 
 **Wat wil ik nog leren?**
-- Meer met update doen
+- Meer data updaten
+- Hoe ik dit project het beste lokaal kan draaien, zonder python servertje
 - JS Framework 
 - Code opdelen in modules
+- Meer werken met verschillende branches
 - Code nog veel functioneler kunnen schrijven
 - Data verwerken in een native app
 - ... en nog veel meer maar dat komt later
