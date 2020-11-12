@@ -2,6 +2,20 @@
 
 ## Cool functions
 
+***Ophalen van de data***<br>
+Hier haal ik de data op met gebruik van een async functie. Hierdoor haalt hij eerst de data binnen en daarna zet hij deze data om naar Json en pas daarna wordt de data mee gestuurd met een functie.
+
+```js
+async function getData(url) {
+  const res = await fetch(url);
+  const data = await res.json();
+
+  showSellingpoint(data);
+}
+
+```
+
+***
 
 ***Toon circles op de map***<br>
 Met de onderstaande code wordt er voor elk object uit de data een circle gemaakt en dmv longitude en latitude op de juiste plek gezet.
@@ -52,3 +66,38 @@ Met de code hieronder filter ik door alle objecten en selecteer ik alleen de obj
 ```
 Dit is het resultaat:
 ![](https://github.com/sreen020/frontend-data/blob/main/githubIMG/filter.png)
+
+
+***
+
+***Trigger de zoom functie***<br>
+Deze functie wordt getriggert wanneer je op een gemeente klikt. De code hieronder zorgt ervoor dat je automagisch inzoomt op die specifieke gemeente. 
+
+Wat gebeurt hier?<br>
+- Allereerst maak je een variable aan met de path coordinaten van de geklikte gemeente
+- Event.stopPropagation zorgt ervoor dat alleen dit element wordt aangeklikt, dit klinkt standaard maar normaal wordt alle parent elementen ook automatisch aangeklikt.
+- Dmv d3.zoom past hij de scale van de zoom aan dmv een ingewikkelde formule die ik van een <a href=“https://observablehq.com/@d3/zoom-to-bounding-box”>website</a> heb.
+
+```js
+
+  function clicked(event, d) {
+    const [[x0, y0], [x1, y1]] = path.bounds(d);
+    event.stopPropagation();
+    area.transition().style("fill", null);
+    d3.select(this).transition().style("fill", "#2e5f74");
+    svg
+      .transition()
+      .duration(750)
+      .call(
+        zoom.transform,
+        d3.zoomIdentity
+          .translate(width / 2, height / 2)
+          .scale(
+            Math.min(8, 0.9 / Math.max((x1 - x0) / width, (y1 - y0) / height))
+          )
+          .translate(-(x0 + x1) / 2, -(y0 + y1) / 2),
+        d3.pointer(event, svg.node())
+      );
+  }
+
+```
