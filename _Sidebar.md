@@ -1,5 +1,5 @@
 <p><strong>Concept</strong></p>
-<p><small><i><a href='https://github.com/sreen020/frontend-data/wiki/Concept'>Concept</a></i></small></p>
+<p><strong><i><a href='https://github.com/sreen020/frontend-data/wiki/Concept'>Concept</a></i></strong></p>
 
 <p><strong>Workflow</strong></p>
 <p><small><i><a href='https://github.com/sreen020/frontend-data/wiki/Workflow'>Workflow</a></i></small></p>
