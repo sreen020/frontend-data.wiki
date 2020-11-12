@@ -41,6 +41,10 @@ var addAmount = function() {…}
 
 ```
 
+
+***
+
+
 ***High-order functions***<br>
 Hierboven zien we dat je een functie kan meegeven aan een variable, je kan hierdoor ook een functie meegeven aan een andere functie. Dit is een high-order function.
 Een voorbeeld van een high-order function is een .filter. Hieronder zie je een voorbeeld hoe ik filter heb gebruikt in mijn project.
