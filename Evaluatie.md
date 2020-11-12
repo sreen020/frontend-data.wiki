@@ -23,4 +23,4 @@ De filmpjes van Curren hebben mij een goede basis gegeven. Hierna heb ik veel ge
 - Code nog veel functioneler kunnen schrijven
 - ... en nog veel meer maar dat komt later
 
-Gek genoeg heb ik ook verassend veel gehad aan dat praatje over imposter syndrome. Ik heb hier een stukje over gelezen en herkende mijzelf hier heel erg in. Met dit in mijn achterhoofd heb ik naar berichten gekeken in onze teams chat. Er zijn veel meer mensen die denken dat iedereen beter is dan dat zij zijn, als je dit gaat begrijpen stel je ook veel liever vragen.
+Gek genoeg heb ik ook verassend veel gehad aan dat praatje over **imposter syndrome**. Ik heb hier een stukje over gelezen en herkende mijzelf hier heel erg in. Met dit in mijn achterhoofd heb ik naar berichten gekeken in onze teams chat. Er zijn veel meer mensen die denken dat iedereen beter is dan dat zij zijn, als je dit gaat begrijpen stel je ook veel liever vragen.
