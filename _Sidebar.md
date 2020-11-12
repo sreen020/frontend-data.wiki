@@ -12,8 +12,6 @@
 
 <p><strong><i><a href='https://github.com/sreen020/frontend-data/wiki/Logbook'>Logbook</a></i></strong></p>
 
-<p><strong><i><a href='https://github.com/sreen020/frontend-data/wiki/Code-quality'>Code-quality</a></i></strong></p>
-
 <p><strong><i><a href='https://github.com/sreen020/frontend-data/wiki/Vizhub-oefeningen'>Vizhub oefeningen</a></i></strong></p>
 
 <p><strong><i><a href='https://github.com/sreen020/frontend-data/wiki/Resourses'>Resourses</a></i></strong></p>
