@@ -1,3 +1,13 @@
+## Debriefing
+
+Vorige blok hebben we geleerd om data te verwerken en hier een verhaal uit te halen. Dit gaan we nu in praktijk oefenen.
+
+De Volkskrant heeft ons gevraagd om een interessant perspectief uit ruwe data uit te lichten. De data die we krijgen komt van het RDW. Het RDW hebben meer dan duizend datasets, hoe ga je uit al deze data een interessant verhaal creëren? De Volkskrant heeft ons een thema mee gegeven namelijk, “auto’s in de stad”. Dit kan variëren van soort auto’s naar parkeerplaatsen naar navigatieroutes. Kortom, genoeg data waar je iets mee kan doen.
+
+
+***
+
+
 ## Concept
 
 Na het inspecteren van de RDW datasets kwam ik er één tegen die me erg aansprak, namelijk GEO Verkooppunten (https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEO-VERKOOPPUNT/cgqw-pfbp/data). Deze dataset staat vol met 14.000 objecten van parkeerautomaten in Nederland. De reden dat deze dataset mij zo erg aanspreekt is omdat ze als een van de enige de datums bijhouden. Hier kan je mooie visualisaties en transities mee maken. Ook vind ik het interessant om te werken met betaalautomaten, iedereen maakt er gebruik van maar bijna niemand weet hoeveel er staan en al helemaal niet wanneer deze zijn neergezet.<br>
