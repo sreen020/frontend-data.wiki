@@ -92,3 +92,23 @@ Deze functie wordt pas uitgevoerd als de data binnengehaald is.
 ```js
 export const zoomFunction = nlData().then((data) => {
 ```
+
+***
+
+In deze functie map ik door de huisDieren array van de data en kijk ik wanneer en hoevaak het woord kat of hond in de dataset staan. Sommige mensen hebben hond bijvoorbeeld chihuahua, teckel en zelfs hont genoemd. Deze waardes moeten ook meegenomen worden als hond. Als je kijkt naar het eerste code voorbeeld zie je dat ik een nieuwe value toevoeg dmv: dataset[key].includes("nieuweValue"). Stel je voor ik heb straks 30 manieren voor het opschrijven van hond dan gaat dit een hele lange statement worden.
+
+```js
+if (chosenData[key].includes("kat") || chosenData[key].includes("geen")) {
+   catCounter++;
+   catArray.push(chosenData[key]);
+}
+```
+
+Ik ben verder gaan zoeken naar een betere manier om dit te voorkomen. Ik heb een lege array gedefineerd die conditions heet, hier zet ik de value's zoals "hont" in en door de code hieronder zoekt hij door de dataset naar deze value's en push hij ze in een lege array.
+
+```js
+if (conditions.some((element) => chosenData[key].includes(element))) {
+   catCounter++;
+   catArray.push(chosenData[key]);
+}
+```
