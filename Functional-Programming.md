@@ -58,3 +58,16 @@ In de parameter van een .filter kan een andere functie als callback meegegeven w
     const filteredUniqueValues = arrayWithAllYears.filter(makeArrUnique)
 
 ```
+
+
+***
+
+***Async Await***
+Hier haal ik de data op met gebruik van een async functie. Hierdoor haalt hij eerst de data binnen en daarna zet hij deze data om naar Json en pas daarna wordt de data mee gestuurd met een functie.
+
+async function getData(url) {
+  const res = await fetch(url);
+  const data = await res.json();
+  
+  showSellingpoint(data);
+}
