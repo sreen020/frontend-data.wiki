@@ -1,6 +1,38 @@
-DATACLEANING
+# DATACLEANING
 
 ## Survey-Data
+
+Survey-Data
+Ik gaan kijken naar de data van vorig blok. Het leek me leuk om te kijken of onze CMD studenten meer katten-mensen zijn of honden-mensen. Deze data was erg “dirty”. In plaats van de dirty data weg te filteren heb ik er voor gekozen om alleen de relevante data mee te nemen. Sommige mensen schrijven met hoofdletters, sommige schreven het ras van hun hond of kat op, sommige noemen het een kat en andere een hond maar de meest verontrustende was toch…. “hont”.
+
+Allereerst heb ik alle values naar kleine letters gezet
+```js
+chosenData = surveyData.map((answer) => answer[columnName].toLowerCase());
+```
+
+In mijn survaydata heb ik (helaas) gewerkt met een hardcoded cleaner. Zo heb ik door de data gekeken welke verschillende values er allemaal waren voor katten en honden en heb ik ze geaccepteerd in de array.
+
+```js
+  const conditionOne = ["kat", "katten", "poes"];
+  const conditionTwo = ["hond", "teckel", "chihuahua", "Hont"];
+
+  for (key in chosenData) {
+    if (conditionOne.some((element) => chosenData[key].includes(element))) {
+      catCounter++;
+      catArray.push(chosenData[key]);
+    } else if (
+      conditionTwo.some((element) => chosenData[key].includes(element))
+    ) {
+      dogCounter++;
+      dogArray.push(chosenData[key]);
+    }
+  }
+
+```
+Hier kwamen dus twee arrays uit, 1 voor katten en 1 voor honden. Ik weet dat je niet kunt doen met data van het RDW dus ik moet nog even goed gaan onderzoeken hoe ik dat ga aanpakken. Ik heb hierdoor wel het volle vertrouwen dat dit gaat lukken.
+
+
+***
 
 
 ## RDW-data
