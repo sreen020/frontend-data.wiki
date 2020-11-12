@@ -32,6 +32,24 @@ addAmount(50);
 
 ```
 
+Je hebt meerdere manieren om door een dataset/array heen te loopen. Zo kan je gebruik maken van een for loop of je maakt gebruik van een .map of een .foreach:
+
+Hier map (loop) ik door de survayData heen en kijk zet ik de values van die specifieke columnName naar kleine letters. Deze functie heb ik zo geschreven omdat ik het zo makkelijk kan ombouwen, bijvoorbeeld voor een update. Ik hoef dan alleen maar de columnName aan te passen en andere data wordt gegenereerd. 
+
+```js 
+let columnName = "huisDieren";
+chosenData = surveyData.map((answer) => answer[columnName].toLowerCase());
+```
+
+In het voorbeeld hieronder gebruik ik een foreach om door de data heen te loopen. 
+```js
+let arrayWithAllYears = [];
+
+data.forEach(element => {
+  arrayWithAllYears.push(element.startdatesellingpoint);
+});
+```
+
 
 Wat je ook veel gebruikt met functional programming is het voorbeeld hieronder: Deze functie wordt aangemaakt als een anonieme functie en wordt geassigned aan de variable “addAmount”, 
 
@@ -115,22 +133,4 @@ if (conditions.some((element) => chosenData[key].includes(element))) {
    catCounter++;
    catArray.push(chosenData[key]);
 }
-```
-
-Zo kan je gebruik maken van een for loop of je maakt gebruik van een .map of een .foreach:
-
-Hier map (loop) ik door de survayData heen en kijk zet ik de values van die specifieke columnName naar kleine letters. Deze functie heb ik zo geschreven omdat ik het zo makkelijk kan ombouwen, bijvoorbeeld voor een update. Ik hoef dan alleen maar de columnName aan te passen en andere data wordt gegenereerd. 
-
-```js 
-let columnName = "huisDieren";
-chosenData = surveyData.map((answer) => answer[columnName].toLowerCase());
-```
-
-In het voorbeeld hieronder gebruik ik een foreach om door de data heen te loopen. 
-```js
-let arrayWithAllYears = [];
-
-data.forEach(element => {
-  arrayWithAllYears.push(element.startdatesellingpoint);
-});
 ```
