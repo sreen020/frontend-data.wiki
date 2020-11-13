@@ -1,1 +1,3 @@
-Welcome to the frontend-data wiki!
+Welkom bij mijn wiki! 
+
+Kies op optie in de navigatie.
