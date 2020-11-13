@@ -179,3 +179,10 @@ Zo had ik bijvoorbeeld een foreach om de functie heen die de circles met D3 aanm
 Ik heb vandaag ook gelet op code conventions. Zo heb ik bijvoorbeeld consistentie gebracht in het aantal quotes, ik heb nu overal dubbelquotes. Normaal gebruik ik plugins als: “Prittier” en “ES Lint” maar deze werken niet goed samen met D3. Dus ik heb extra goed moeten letten op de indentation (aantal spaties pet tab) om mijn code overzichtelijk te houden. Een andere convention waar ik op heb gelet ik de benaming van mijn variabele en functies. Dit moeten duidelijke namen zijn waarmee iemand anders zo mee door kan werken.
 
 Ook heb de sommige functies verplaatst waardoor het leesbaarder is van boven naar beneden. ***COMMENTS*** Voor vandaag had ik bij veel stukken code ook comments staan maar andere delen helemaal niet… Ik moet dit mijzelf aanleren om standaard en altijd duidelijke comments te schrijven. Dit heb ik nu ook gedaan.
+
+***
+
+## 12-11-2020
+Vandaag heb ik mijn code live gezet op GitHub pages. De rest van de dag heb ik gewerkt aan mijn <a href=“https://github.com/sreen020/frontend-data/wiki”>wiki</a>
+
+***Live link: https://sreen020.github.io/frontend-data/***
