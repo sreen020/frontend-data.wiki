@@ -153,3 +153,29 @@ Ik heb een lijstje voor mijzelf gemaakt met dingen die ik nodig heb:
 - Ook wil ik het aantal punten zien dat er op dat moment op de kaart staan.
 
 Wanneer ik dit voor mijzelf zo opschrijf werkt dit een stuk handiger en overzichtelijker. In mijn wiki staat elke stap beschreven met een stuk code erbij. 
+
+
+***
+
+
+**11-11-2020**
+
+Vandaag is het schoonmaakdag. Alle functionaliteiten die ik op dit moment kan realiseren zitten in mijn project. Nog niet alles is even netjes geschreven. Vandaag ga ik hier aan werken.
+
+Zo had ik bijvoorbeeld een foreach om de functie heen die de circles met D3 aanmaakt… Door dit te doen werk je om D3 heen. Ik heb dit nu aangepast door de onderstaande code te gebruiken. Hierdoor loopt hij met D3 door de objecten uit de .data en genereert hij een <circle> elementen voor elk object.
+
+```js
+  function setPoints(data) {
+    const points = g.selectAll("circle")
+      .data(data)
+      .enter()
+    .append("circle")
+       .attr("r", 3)
+       .attr("cx", function(d) { return projection([d.location.longitude, d.location.latitude])[0] })
+       .attr("cy", function(d) { return projection([d.location.longitude, d.location.latitude])[1] })
+
+```
+
+Ik heb vandaag ook gelet op code conventions. Zo heb ik bijvoorbeeld consistentie gebracht in het aantal quotes, ik heb nu overal dubbelquotes. Normaal gebruik ik plugins als: “Prittier” en “ES Lint” maar deze werken niet goed samen met D3. Dus ik heb extra goed moeten letten op de indentation (aantal spaties pet tab) om mijn code overzichtelijk te houden. Een andere convention waar ik op heb gelet ik de benaming van mijn variabele en functies. Dit moeten duidelijke namen zijn waarmee iemand anders zo mee door kan werken.
+
+Ook heb de sommige functies verplaatst waardoor het leesbaarder is van boven naar beneden. ***COMMENTS*** Voor vandaag had ik bij veel stukken code ook comments staan maar andere delen helemaal niet… Ik moet dit mijzelf aanleren om standaard en altijd duidelijke comments te schrijven. Dit heb ik nu ook gedaan.
