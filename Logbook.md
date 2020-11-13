@@ -158,7 +158,7 @@ Wanneer ik dit voor mijzelf zo opschrijf werkt dit een stuk handiger en overzich
 ***
 
 
-**11-11-2020**
+## 11-11-2020
 
 Vandaag is het schoonmaakdag. Alle functionaliteiten die ik op dit moment kan realiseren zitten in mijn project. Nog niet alles is even netjes geschreven. Vandaag ga ik hier aan werken.
 
