@@ -137,3 +137,19 @@ Rowin (zelfde probleem), Gijs en ik hebben bijna 2 uur met elkaar in een call ge
 
 TopoJson: https://cartomap.github.io/nl/
 https://vizhub.com/sreen020/f29bf760c4ef40efaa0343794f63e1d0
+
+***
+
+
+## 10-11-2020
+Vandaag gaan we werken aan de update functie. Ik wil uiteindelijk op een jaar kunnen klikken en alleen de punten op de map zien die uit dat jaar komen. Hoe ga ik dit doen?
+
+Ik heb een lijstje voor mijzelf gemaakt met dingen die ik nodig heb:
+
+- De (unieke) jaren uit de data halen, dit worden knoppen om te filteren
+- Automatisch een array maken met de objecten uit het geselecteerde jaar
+- Van deze array de juiste informatie klaarzetten voor de update functies
+- De punten weghalen met een exit en remove en de nieuwe punten neerzetten op de juiste locaties
+- Ook wil ik het aantal punten zien dat er op dat moment op de kaart staan.
+
+Wanneer ik dit voor mijzelf zo opschrijf werkt dit een stuk handiger en overzichtelijker. In mijn wiki staat elke stap beschreven met een stuk code erbij. 
