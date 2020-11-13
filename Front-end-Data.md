@@ -2,6 +2,38 @@
 
 ## Cool functions
 
+***Update circles op de map***
+
+In mijn project worden standaard alle circles getoond. Wanneer je op een filter button klikt zullen deze punten updaten. Dit gebeurt door de meegekregen data te updaten. In het stuk code hieronder zie je hoe dit gaat. Allereerst gaat D3 de points/circles selecteren (deze zijn er nog niet). Daarna maakt hij voor elk object uit de database een <circle> element aan. Deze circles worden door de cx en cy attributen op de juiste plek neergezet. Wanneer er meer circles op de map zijn dan objecten in de data zal hij de overige/onnodige elementen verwijderen door de .exit en .remove functies. Uiteindelijk roep ik deze functie aan met de geüpdate data. Er zullen nu punten bijkomen of weggehaald worden aan de hand van de nieuwe data en deze worden in de circles gezet op de juiste plek.
+
+```js
+ function setPoints(data) {
+    const points = g.selectAll("circle").data(data)
+
+    // CREATE
+    points.enter()
+        .append("circle")
+        .attr("r", 3)
+        .attr("cx", function(d) { return projection([d.location.longitude, d.location.latitude])[0] })
+        .attr("cy", function(d) { return projection([d.location.longitude, d.location.latitude])[1] })
+        .on("mouseover", mouseOver)
+        .on("mousemove", mouseMove)
+        .on("mouseout", mouseOut)
+
+    // REMOVE
+    points.exit()
+          .remove()
+
+
+    //UPDATE
+    function changeYear(i) {
+      const filteredYear = data.filter(row => row.startdatesellingpoint ? row.startdatesellingpoint.slice(0, 4) == i : null)
+      setPoints(filteredYear);
+    }
+```
+
+***
+
 ***Ophalen van de data***<br>
 Hier haal ik de data op met gebruik van een async functie. Hierdoor haalt hij eerst de data binnen en daarna zet hij deze data om naar Json en pas daarna wordt de data mee gestuurd met een functie.
 
