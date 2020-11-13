@@ -183,6 +183,7 @@ Ook heb de sommige functies verplaatst waardoor het leesbaarder is van boven naa
 ***
 
 ## 12-11-2020
-Vandaag heb ik mijn code live gezet op GitHub pages. De rest van de dag heb ik gewerkt aan mijn <a href=“https://github.com/sreen020/frontend-data/wiki”>wiki</a>
+Vandaag heb ik mijn code live gezet op GitHub pages. De rest van de dag heb ik gewerkt aan mijn wiki.
 
+***Link wiki: https://github.com/sreen020/frontend-data/wiki***
 ***Live link: https://sreen020.github.io/frontend-data/***
