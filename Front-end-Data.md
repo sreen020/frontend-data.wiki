@@ -4,7 +4,8 @@
 
 ***Update circles op de map***
 
-In mijn project worden standaard alle circles getoond. Wanneer je op een filter button klikt zullen deze punten updaten. Dit gebeurt door de meegekregen data te updaten. In het stuk code hieronder zie je hoe dit gaat. Allereerst gaat D3 de points/circles selecteren (deze zijn er nog niet). Daarna maakt hij voor elk object uit de database een <circle> element aan. Deze circles worden door de cx en cy attributen op de juiste plek neergezet. Wanneer er meer circles op de map zijn dan objecten in de data zal hij de overige/onnodige elementen verwijderen door de .exit en .remove functies. Uiteindelijk roep ik deze functie aan met de geüpdate data. Er zullen nu punten bijkomen of weggehaald worden aan de hand van de nieuwe data en deze worden in de circles gezet op de juiste plek.
+In mijn project worden standaard alle circles getoond. Wanneer je op een filter button klikt zullen deze punten updaten. Dit gebeurt door de meegekregen data te updaten. In het stuk code hieronder zie je hoe dit gaat. D3 werkt op een aparte manier, je moet namelijk een DOM element selecteren dat nog niet bestaat, in dit geval circle. Door het gebruik van **.enter** identificeert hij zich als het DOM element die toegevoegd moet worden als de array langer is dan het aantal elementen dat er al staan. Als er nog geen van deze elementen staan voegt hij er evenveel toe als het aantal objecten in .data. In dit geval maakt hij dus voor elk object uit de data een <circle element aan. Deze circles worden door de cx en cy attributen op de juiste plek neergezet. Wanneer er meer circles op de map zijn dan objecten in de data zal hij de overige/onnodige elementen verwijderen door de .exit en .remove functies. Uiteindelijk roep ik deze functie aan met de geüpdate data. Er zullen nu punten bijkomen of weggehaald worden aan de hand van de nieuwe data en deze worden in de circles gezet op de juiste plek.<br>
+Ook zie je dat er onderaan drie verschillende functies worden aangeroepen aan de hand van een event. Dit zorgt ervoor dat de tooltip zichtbaar wordt met de juiste data.
 
 ```js
  function setPoints(data) {
@@ -51,7 +52,7 @@ async function getData(url) {
 
 ***Toon circles op de map***<br>
 Met de onderstaande code wordt er voor elk object uit de data een circle gemaakt en dmv longitude en latitude op de juiste plek gezet. <br>
-Ook zie je dat er onderaan drie verschillende functies worden aangeroepen aan de hand van een event. Dit zorgt ervoor dat de tooltip zichtbaar wordt met de juiste data
+
 
 ```js
 
@@ -68,8 +69,7 @@ Ook zie je dat er onderaan drie verschillende functies worden aangeroepen aan de
 
 ```
 
-D3 werkt op een aparte manier, je moet namelijk een DOM element selecteren dat nog niet bestaat, in dit geval circle. Door het gebruik van **.enter** identificeert hij zich als het DOM element die toegevoegd moet worden als de array langer is dan het aantal elementen dat er staan. Als er nog geen van deze elementen staan voegt hij er evenveel toe als het aantal objecten in .data. Door hierna .append('circle') te doen weet hij welk element hij moet toevoegen en hier kan je dmv .attr ook attributen aan meegeven.<br>
-Dit zelfde kan je doen met **.exit()** en **.remove**. Wanneer het aantal values uit jouw array minder is dan het aantal DOM elementen kan je die weghalen door het volgende te doen:
+
 
 Stel je voor dat in deze div 10 P elementen staan. Je past de data aan waardoor je nog maar 3 objecten in de .data hebt staan. Door de onderstaande code haalt hij de overige/onnodige elementen weg.
 
