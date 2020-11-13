@@ -130,7 +130,7 @@ Vandaag heb ik veel lopen schelden tegen mijn laptop… Alles ging mis en ik heb
 ***
 
 
-## 7-11-2020
+## 9-11-2020
 Gijs to the rescue!<br>
 Rowin (zelfde probleem), Gijs en ik hebben bijna 2 uur met elkaar in een call gezeten om de problemen op te lossen. Uiteindelijk zijn we er uitgekomen. Ik ben erg blij dat het opgelost is maar teleurgesteld in de oorzaak van het probleem. Na heel veel verschillende dingen proberen zijn we maar gaan kijken naar de versies van D3 en de andere packages en ja hoor. De topojson package was een andere update dat de D3 zelf… met een simpele link was het allemaal opgelost. Na al het “kloten” op het probleem te vinden moest de code nog wel een beetje herschreven worden maar dit was zo gedaan.
 
